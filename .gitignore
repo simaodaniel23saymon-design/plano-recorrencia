@@ -24,3 +24,9 @@ npm-debug.log*
 # Build (se adicionar ferramentas no futuro)
 dist/
 .cache/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
