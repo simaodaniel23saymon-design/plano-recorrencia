@@ -5,7 +5,7 @@
 
 .crypto-page {
     position: relative;
-    overflow: hidden;
+    overflow-x: hidden;
 }
 
 /* Fundo blockchain animado */
@@ -96,6 +96,101 @@
     line-height: 1.8;
 }
 
+/* Navegação rápida entre corretoras */
+.brokers-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    justify-content: center;
+    margin-bottom: var(--spacing-2xl);
+    padding: var(--spacing-md);
+    background: rgba(26, 37, 56, 0.6);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    position: sticky;
+    top: 80px;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+}
+
+.brokers-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-sm) var(--spacing-md);
+    color: var(--text-light);
+    text-decoration: none;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.brokers-nav-link:hover,
+.brokers-nav-link.active {
+    color: var(--primary-dark);
+    background: var(--accent-cyan);
+    border-color: var(--accent-cyan);
+}
+
+.brokers-nav-link {
+    cursor: pointer;
+    background: transparent;
+    font-family: inherit;
+}
+
+/* Painéis — só mostra a corretora seleccionada */
+.broker-panel {
+    display: none;
+}
+
+.broker-panel.active {
+    display: block;
+    animation: fadeInPage 0.4s ease;
+}
+
+.brokers-empty-hint {
+    text-align: center;
+    padding: var(--spacing-xl);
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.brokers-empty-hint i {
+    color: var(--accent-cyan);
+    margin-right: var(--spacing-xs);
+}
+
+.broker-link-section--pending {
+    background: rgba(212, 175, 55, 0.08);
+}
+
+.broker-link-pending {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.broker-link-pending i {
+    color: var(--accent-gold);
+    margin-right: var(--spacing-xs);
+}
+
+.broker-card:target {
+    border-color: var(--accent-gold);
+    box-shadow: 0 0 40px rgba(212, 175, 55, 0.2);
+}
+
+.broker-videos h4 i {
+    margin-right: var(--spacing-xs);
+}
+
+.video-slot--empty i {
+    margin-right: var(--spacing-xs);
+    color: var(--accent-cyan);
+}
+
 /* Cartões de corretoras */
 .brokers-grid {
     display: flex;
@@ -146,6 +241,30 @@
 .broker-info p {
     color: var(--text-muted);
     font-size: 1rem;
+}
+
+/* Link oficial de cada corretora */
+.broker-link-section {
+    padding: var(--spacing-lg) var(--spacing-xl);
+    background: rgba(0, 212, 255, 0.05);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.broker-link-btn {
+    min-width: 260px;
+}
+
+.broker-link-note {
+    margin-top: var(--spacing-sm);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.broker-link-note code {
+    color: var(--accent-cyan);
+    font-size: 0.8rem;
 }
 
 .broker-videos {
@@ -204,4 +323,15 @@
     }
 
     .videos-list { grid-template-columns: 1fr; }
+
+    .brokers-nav {
+        top: 70px;
+        position: relative;
+    }
+
+    .brokers-nav-link {
+        flex: 1 1 calc(50% - var(--spacing-sm));
+        justify-content: center;
+        font-size: 0.8rem;
+    }
 }

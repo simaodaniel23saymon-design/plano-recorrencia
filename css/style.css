@@ -281,6 +281,29 @@ main {
 
 .btn-primary:active { transform: scale(0.98); }
 
+.btn .fa-solid,
+.btn .fa-regular {
+    margin-left: 0.35em;
+    font-size: 0.9em;
+}
+
+.btn .fa-solid:first-child,
+.btn .fa-regular:first-child {
+    margin-left: 0;
+    margin-right: 0.35em;
+}
+
+/* Ícones Font Awesome — categorias e UI */
+.fa-icon {
+    color: var(--accent-cyan);
+}
+
+.category-icon .fa-solid {
+    font-size: 2.5rem;
+    color: var(--accent-cyan);
+    display: block;
+}
+
 /* ==========================================
    CARDS GRID (compartilhado)
    ========================================== */
@@ -368,6 +391,22 @@ main {
     border-radius: var(--radius-lg);
 }
 
+.video-fallback {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    margin-top: var(--spacing-sm);
+    color: var(--accent-cyan);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.video-fallback:hover {
+    color: var(--accent-gold);
+}
+
 .video-title {
     font-family: var(--font-display);
     font-size: 1.2rem;
@@ -423,10 +462,9 @@ main {
     box-shadow: 0 6px 28px rgba(37, 211, 102, 0.7);
 }
 
-.whatsapp-float svg {
-    width: 32px;
-    height: 32px;
-    fill: #fff;
+.whatsapp-float i {
+    font-size: 32px;
+    color: #fff;
 }
 
 @keyframes whatsappPulse {
@@ -488,5 +526,5 @@ main {
     .page-container { padding: var(--spacing-lg) var(--spacing-sm); }
     .btn { padding: var(--spacing-sm) var(--spacing-md); font-size: 0.9rem; }
     .whatsapp-float { width: 52px; height: 52px; bottom: 16px; right: 16px; }
-    .whatsapp-float svg { width: 28px; height: 28px; }
+    .whatsapp-float i { font-size: 28px; }
 }

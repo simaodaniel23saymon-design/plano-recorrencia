@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Vida Emocional — Transforme a sua realidade emocional e desbloqueie o seu verdadeiro potencial.">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data: https:; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com; connect-src 'self'; font-src 'self' https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
+    <meta name="referrer" content="origin-when-cross-origin">
     <title>Vida Emocional — Plano Recorrência</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/emocional.css">
 </head>
@@ -24,6 +25,7 @@
             </button>
             <ul class="navbar-menu" id="navbarMenu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#planos-recorrencia" class="nav-link">Planos Recorrência</a></li>
                 <li><a href="emocional.html" class="nav-link">Vida Emocional</a></li>
                 <li><a href="crypto.html" class="nav-link">Cripto &amp; Trading</a></li>
                 <li><a href="ebooks.html" class="nav-link">eBooks</a></li>
@@ -58,28 +60,28 @@
 
             <!-- CATEGORIA — Todas -->
             <article class="category-card active" data-category="all">
-                <div class="category-icon" aria-hidden="true">🌟</div>
+                <div class="category-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></div>
                 <h3>Todos os Vídeos</h3>
                 <p>Ver todo o conteúdo disponível</p>
             </article>
 
             <!-- CATEGORIA 1 — Desbloquear Emoções -->
             <article class="category-card" data-category="desbloquear">
-                <div class="category-icon" aria-hidden="true">🔓</div>
+                <div class="category-icon" aria-hidden="true"><i class="fa-solid fa-lock-open"></i></div>
                 <h3>Desbloquear Emoções</h3>
                 <p>Técnicas para compreender e transformar emoções</p>
             </article>
 
             <!-- CATEGORIA 2 — Hábitos Antigos -->
             <article class="category-card" data-category="habitos">
-                <div class="category-icon" aria-hidden="true">🌱</div>
+                <div class="category-icon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></div>
                 <h3>Deixar Hábitos Antigos</h3>
                 <p>Liberte-se de padrões limitantes</p>
             </article>
 
             <!-- CATEGORIA 3 — Mentorias -->
             <article class="category-card" data-category="mentorias">
-                <div class="category-icon" aria-hidden="true">🎥</div>
+                <div class="category-icon" aria-hidden="true"><i class="fa-solid fa-circle-play"></i></div>
                 <h3>Mentorias em Vídeo</h3>
                 <p>Aulas práticas e sessões exclusivas</p>
             </article>
@@ -93,162 +95,24 @@
         <section class="videos-section" data-category="desbloquear">
             <h3>Desbloquear Emoções</h3>
             <div class="videos-grid">
-
-                <!-- VIDEO 1 VIDA EMOCIONAL -->
-                <div class="video-item">
-                    <div class="video-container">
-                        <iframe
-                            src="https://www.youtube.com/embed/COLOCAR_VIDEO_ID"
-                            title="Desbloquear Emoções — Vídeo 1"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-                    <h3 class="video-title">Título do Vídeo 1 — Desbloquear Emoções</h3>
-                </div>
-
-                <!-- VIDEO 2 -->
-                <div class="video-item">
-                    <div class="video-container">
-                        <iframe
-                            src="https://www.youtube.com/embed/COLOCAR_VIDEO_ID"
-                            title="Desbloquear Emoções — Vídeo 2"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-                    <h3 class="video-title">Título do Vídeo 2</h3>
-                </div>
-
-                <!-- VIDEO 3 -->
-                <div class="video-item">
-                    <div class="video-container">
-                        <iframe
-                            src="https://www.youtube.com/embed/COLOCAR_VIDEO_ID"
-                            title="Desbloquear Emoções — Vídeo 3"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-                    <h3 class="video-title">Título do Vídeo 3</h3>
-                </div>
-
-                <!-- Espaço para mais vídeos — Duplicar bloco .video-item -->
-                <div class="video-slot--empty">
-                    <!-- ADICIONAR MAIS VÍDEOS AQUI -->
-                    Espaço reservado para novos vídeos
-                </div>
+                <div class="video-slot--empty"><i class="fa-solid fa-clock" aria-hidden="true"></i> Conteúdo em breve</div>
+                <div class="video-slot--empty"><i class="fa-solid fa-plus" aria-hidden="true"></i> Espaço reservado para novos vídeos</div>
             </div>
         </section>
 
-        <!-- ============================================
-             VÍDEOS — Deixar Hábitos Antigos
-             ============================================ -->
         <section class="videos-section" data-category="habitos">
             <h3>Deixar Hábitos Antigos</h3>
             <div class="videos-grid">
-
-                <!-- VIDEO 1 HÁBITOS -->
-                <div class="video-item">
-                    <div class="video-container">
-                        <iframe
-                            src="https://www.youtube.com/embed/COLOCAR_VIDEO_ID"
-                            title="Hábitos Antigos — Vídeo 1"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-                    <h3 class="video-title">Título do Vídeo 1 — Hábitos Antigos</h3>
-                </div>
-
-                <!-- VIDEO 2 -->
-                <div class="video-item">
-                    <div class="video-container">
-                        <iframe
-                            src="https://www.youtube.com/embed/COLOCAR_VIDEO_ID"
-                            title="Hábitos Antigos — Vídeo 2"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-                    <h3 class="video-title">Título do Vídeo 2</h3>
-                </div>
-
-                <!-- VIDEO 3 -->
-                <div class="video-item">
-                    <div class="video-container">
-                        <iframe
-                            src="https://www.youtube.com/embed/COLOCAR_VIDEO_ID"
-                            title="Hábitos Antigos — Vídeo 3"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-                    <h3 class="video-title">Título do Vídeo 3</h3>
-                </div>
-
-                <!-- Espaço para mais -->
-                <div class="video-slot--empty">Espaço reservado para novos vídeos</div>
+                <div class="video-slot--empty"><i class="fa-solid fa-clock" aria-hidden="true"></i> Conteúdo em breve</div>
+                <div class="video-slot--empty"><i class="fa-solid fa-plus" aria-hidden="true"></i> Espaço reservado para novos vídeos</div>
             </div>
         </section>
 
-        <!-- ============================================
-             VÍDEOS — Mentorias
-             ============================================ -->
         <section class="videos-section" data-category="mentorias">
             <h3>Mentorias em Vídeo</h3>
             <div class="videos-grid">
-
-                <!-- VIDEO 1 MENTORIAS -->
-                <div class="video-item">
-                    <div class="video-container">
-                        <iframe
-                            src="https://www.youtube.com/embed/COLOCAR_VIDEO_ID"
-                            title="Mentorias — Vídeo 1"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-                    <h3 class="video-title">Título do Vídeo 1 — Mentoria</h3>
-                </div>
-
-                <!-- VIDEO 2 -->
-                <div class="video-item">
-                    <div class="video-container">
-                        <iframe
-                            src="https://www.youtube.com/embed/COLOCAR_VIDEO_ID"
-                            title="Mentorias — Vídeo 2"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-                    <h3 class="video-title">Título do Vídeo 2</h3>
-                </div>
-
-                <!-- VIDEO 3 -->
-                <div class="video-item">
-                    <div class="video-container">
-                        <iframe
-                            src="https://www.youtube.com/embed/COLOCAR_VIDEO_ID"
-                            title="Mentorias — Vídeo 3"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-                    <h3 class="video-title">Título do Vídeo 3</h3>
-                </div>
-
-                <!-- Espaço para mais -->
-                <div class="video-slot--empty">Espaço reservado para novos vídeos</div>
+                <div class="video-slot--empty"><i class="fa-solid fa-clock" aria-hidden="true"></i> Conteúdo em breve</div>
+                <div class="video-slot--empty"><i class="fa-solid fa-plus" aria-hidden="true"></i> Espaço reservado para novos vídeos</div>
             </div>
         </section>
 

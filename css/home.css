@@ -57,6 +57,51 @@
     margin: var(--spacing-2xl) 0;
 }
 
+/* Secção Planos Recorrência — vídeos introdutórios */
+.planos-section {
+    margin-bottom: var(--spacing-2xl);
+    padding: var(--spacing-2xl);
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+}
+
+.planos-header {
+    margin-bottom: var(--spacing-xl);
+}
+
+.planos-header .section-subtitle {
+    margin-bottom: 0;
+}
+
+.planos-videos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.planos-video-item {
+    background: rgba(15, 20, 25, 0.4);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    border: 1px solid rgba(45, 74, 111, 0.5);
+    transition: var(--transition);
+}
+
+.planos-video-item:hover {
+    border-color: var(--accent-gold);
+}
+
+.planos-video-item .video-title {
+    margin-bottom: 0;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .planos-section { padding: var(--spacing-lg); }
+    .planos-videos-grid { grid-template-columns: 1fr; }
+}
+
 /* Sobre (secção na home ou página dedicada) */
 .about-content {
     display: grid;
