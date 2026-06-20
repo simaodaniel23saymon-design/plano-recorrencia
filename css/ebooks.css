@@ -1,0 +1,149 @@
+/* ============================================
+   PLANO RECORRÊNCIA — E-Books e Guias
+   ============================================ */
+
+.ebooks-page {
+    position: relative;
+}
+
+/* Hero E-Books */
+.ebooks-hero {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    margin-bottom: var(--spacing-2xl);
+    border: 1px solid rgba(46, 204, 113, 0.3);
+    box-shadow: var(--shadow-lg);
+}
+
+.ebooks-hero img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.ebooks-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(15, 20, 25, 0.95) 0%, rgba(45, 90, 74, 0.4) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: var(--spacing-2xl);
+}
+
+.ebooks-hero-overlay h2 {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    color: var(--accent-gold);
+    margin-bottom: var(--spacing-sm);
+}
+
+.ebooks-hero-overlay p {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    max-width: 600px;
+}
+
+.ebooks-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto var(--spacing-2xl);
+    padding: var(--spacing-xl);
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+}
+
+.ebooks-intro p {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+/* Grid de E-Books */
+.ebooks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.ebook-card {
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.ebook-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent-gold);
+    box-shadow: var(--shadow-lg);
+}
+
+.ebook-cover {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--primary-blue), var(--primary-dark));
+}
+
+.ebook-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.ebook-card:hover .ebook-cover img {
+    transform: scale(1.05);
+}
+
+.ebook-body {
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    flex: 1;
+}
+
+.ebook-body h3 {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    color: var(--accent-gold);
+}
+
+.ebook-body p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.ebook-body .btn {
+    align-self: flex-start;
+    margin-top: var(--spacing-sm);
+}
+
+/* Slot vazio para novos e-books */
+.ebook-slot--empty {
+    border: 2px dashed var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-2xl);
+    text-align: center;
+    color: var(--text-muted);
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .ebooks-hero img { height: 250px; }
+    .ebooks-hero-overlay h2 { font-size: 2rem; }
+    .ebooks-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,207 @@
+/* ============================================
+   PLANO RECORRÊNCIA — Cripto & Trading
+   Tema blockchain premium
+   ============================================ */
+
+.crypto-page {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Fundo blockchain animado */
+.crypto-page::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 20% 50%, rgba(0, 212, 255, 0.06) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 50%),
+        linear-gradient(180deg, var(--primary-dark) 0%, #0a1628 100%);
+    z-index: -2;
+    pointer-events: none;
+}
+
+.crypto-page::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    z-index: -1;
+    pointer-events: none;
+    animation: gridMove 20s linear infinite;
+}
+
+@keyframes gridMove {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(60px, 60px); }
+}
+
+/* Hero Cripto */
+.crypto-hero {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    margin-bottom: var(--spacing-2xl);
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    box-shadow: var(--shadow-lg);
+}
+
+.crypto-hero img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.crypto-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(15, 20, 25, 0.95) 0%, rgba(15, 20, 25, 0.3) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: var(--spacing-2xl);
+}
+
+.crypto-hero-overlay h2 {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    color: var(--accent-gold);
+    margin-bottom: var(--spacing-sm);
+}
+
+.crypto-hero-overlay p {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    max-width: 600px;
+}
+
+.crypto-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto var(--spacing-2xl);
+    padding: var(--spacing-xl);
+    background: rgba(26, 37, 56, 0.6);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    backdrop-filter: blur(8px);
+}
+
+.crypto-intro p {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+/* Cartões de corretoras */
+.brokers-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2xl);
+}
+
+.broker-card {
+    background: rgba(26, 37, 56, 0.8);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    transition: var(--transition);
+    backdrop-filter: blur(10px);
+}
+
+.broker-card:hover {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.15);
+}
+
+.broker-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-xl);
+    background: linear-gradient(135deg, rgba(26, 58, 92, 0.8) 0%, rgba(15, 20, 25, 0.6) 100%);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.broker-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-md);
+    object-fit: contain;
+    background: #fff;
+    padding: 8px;
+    flex-shrink: 0;
+}
+
+.broker-info h3 {
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    color: var(--accent-gold);
+    margin-bottom: var(--spacing-xs);
+}
+
+.broker-info p {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.broker-videos {
+    padding: var(--spacing-xl);
+}
+
+.broker-videos h4 {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    color: var(--accent-cyan);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.videos-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.video-item {
+    background: rgba(15, 20, 25, 0.5);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    border: 1px solid rgba(45, 74, 111, 0.5);
+    transition: var(--transition);
+}
+
+.video-item:hover {
+    border-color: var(--accent-gold);
+}
+
+/* Espaço reservado para novos vídeos */
+.video-slot--empty {
+    border: 2px dashed var(--border-color);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-xl);
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .crypto-hero img { height: 280px; }
+
+    .crypto-hero-overlay h2 { font-size: 2rem; }
+
+    .broker-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .videos-list { grid-template-columns: 1fr; }
+}
